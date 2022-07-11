@@ -1,4 +1,4 @@
-## DSL 1.0
+## 🏄 DSL 1.0
 
 In `trailblazer-activity-dsl-linear` release 1.0 we 
 * introduce composable input/output filters using `In()`, `Out()` and `Inject()`
