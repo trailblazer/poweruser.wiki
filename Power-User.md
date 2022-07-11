@@ -1,3 +1,5 @@
+We will have a full-blown community site online "soon", where we announce changes, reach out for testing campaigns, reward you, and much more.  Until this is done, we are using this wiki to announce testing campaigns.
+
 ## 🏄 DSL 1.0
 
 (11-July-2022)
