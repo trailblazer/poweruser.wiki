@@ -22,3 +22,7 @@ gem "trailblazer-macro", github: "trailblazer/trailblazer-macro", branch: "dsl-1
 gem "trailblazer-operation", github: "trailblazer/trailblazer-operation", branch: "dsl-1-0"
 gem "trailblazer-macro-contract", github: "trailblazer/trailblazer-macro-contract", branch: "dsl-10"
 ```
+
+# Want to help?
+
+* Visualizer for taskWrap/input/output (TBD)
