@@ -16,14 +16,10 @@ In `trailblazer-activity-dsl-linear` release 1.0 we
 For testing, please change your `Gemfile`.
 
 ```ruby
-# 11-July-2020 14:04
-gem "trailblazer-activity-dsl-linear", github: "trailblazer/trailblazer-activity-dsl-linear"
-gem "trailblazer-activity", github: "trailblazer/trailblazer-activity"
-gem "trailblazer-developer", github: "trailblazer/trailblazer-developer"
-gem "trailblazer-macro", github: "trailblazer/trailblazer-macro", branch: "dsl-1-0"
-gem "trailblazer-operation", github: "trailblazer/trailblazer-operation", branch: "dsl-1-0"
-gem "trailblazer-macro-contract", github: "trailblazer/trailblazer-macro-contract", branch: "dsl-10"
-```
+# 02-August-2022
+gem "trailblazer-rails", github: "trailbazer/trailblazer-rails", branch: "dsl-1.0" # if you use Rails anywhere
+gem "trailblazer", ">= 2.1.1.beta1"
+
 
 # Want to help?
 
