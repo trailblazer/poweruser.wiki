@@ -17,7 +17,7 @@ For testing, please change your `Gemfile`.
 
 ```ruby
 # 02-August-2022
-gem "trailblazer-rails", github: "trailbazer/trailblazer-rails", branch: "dsl-1.0" # if you use Rails anywhere
+gem "trailblazer-rails", github: "trailblazer/trailblazer-rails", branch: "dsl-1.0" # if you use Rails anywhere
 gem "trailblazer", ">= 2.1.1.beta1"
 ```
 
